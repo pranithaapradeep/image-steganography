@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+test_image.*

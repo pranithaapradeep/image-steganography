@@ -1,0 +1,9 @@
+@echo off
+echo Starting Image Steganography Application...
+echo.
+echo Installing dependencies if needed...
+pip install -r requirements.txt
+echo.
+echo Launching application...
+python image_steganography.py
+pause
